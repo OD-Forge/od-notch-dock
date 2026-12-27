@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="no-js" data-page="index">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.title">OD Notch &amp; Dock: a glass notch and dock for Windows</title>
+<meta name="description" content="OD Notch &amp; Dock adds a glass notch to the top of your Windows screen and a dock to the bottom: music, calendar, clipboard, search and system controls, one hover away." data-i18n-attr="content:meta.desc">
+<meta name="theme-color" content="#0a0a0e">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://od-forge.github.io/od-notch-dock/">
+<link rel="alternate" hreflang="tr-TR" href="https://od-forge.github.io/od-notch-dock/?lang=tr">
+<link rel="alternate" hreflang="en-US" href="https://od-forge.github.io/od-notch-dock/?lang=en">
+<link rel="alternate" hreflang="zh-CN" href="https://od-forge.github.io/od-notch-dock/?lang=zh">
+<link rel="alternate" hreflang="ja-JP" href="https://od-forge.github.io/od-notch-dock/?lang=ja">
+<link rel="alternate" hreflang="ko-KR" href="https://od-forge.github.io/od-notch-dock/?lang=ko">
+<link rel="alternate" hreflang="ar-SA" href="https://od-forge.github.io/od-notch-dock/?lang=ar">
+<link rel="alternate" hreflang="th-TH" href="https://od-forge.github.io/od-notch-dock/?lang=th">
+<link rel="alternate" hreflang="hi-IN" href="https://od-forge.github.io/od-notch-dock/?lang=hi">
+<link rel="alternate" hreflang="vi-VN" href="https://od-forge.github.io/od-notch-dock/?lang=vi">
+<link rel="alternate" hreflang="id-ID" href="https://od-forge.github.io/od-notch-dock/?lang=id">
+<link rel="alternate" hreflang="ru-RU" href="https://od-forge.github.io/od-notch-dock/?lang=ru">
+<link rel="alternate" hreflang="uk-UA" href="https://od-forge.github.io/od-notch-dock/?lang=uk">
+<link rel="alternate" hreflang="pl-PL" href="https://od-forge.github.io/od-notch-dock/?lang=pl">
+<link rel="alternate" hreflang="cs-CZ" href="https://od-forge.github.io/od-notch-dock/?lang=cs">
+<link rel="alternate" hreflang="ro-RO" href="https://od-forge.github.io/od-notch-dock/?lang=ro">
+<link rel="alternate" hreflang="de-DE" href="https://od-forge.github.io/od-notch-dock/?lang=de">
+<link rel="alternate" hreflang="fr-FR" href="https://od-forge.github.io/od-notch-dock/?lang=fr">
+<link rel="alternate" hreflang="es-ES" href="https://od-forge.github.io/od-notch-dock/?lang=es">
+<link rel="alternate" hreflang="it-IT" href="https://od-forge.github.io/od-notch-dock/?lang=it">
+<link rel="alternate" hreflang="pt-PT" href="https://od-forge.github.io/od-notch-dock/?lang=pt">
+<link rel="alternate" hreflang="nl-NL" href="https://od-forge.github.io/od-notch-dock/?lang=nl">
+<link rel="alternate" hreflang="sr-Latn-RS" href="https://od-forge.github.io/od-notch-dock/?lang=sr">
+<link rel="alternate" hreflang="fa-IR" href="https://od-forge.github.io/od-notch-dock/?lang=fa">
+<link rel="alternate" hreflang="x-default" href="https://od-forge.github.io/od-notch-dock/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OD Notch &amp; Dock">
+<meta property="og:title" content="OD Notch &amp; Dock: a glass notch and dock for Windows" data-i18n-attr="content:meta.title">
+<meta property="og:description" content="OD Notch &amp; Dock adds a glass notch to the top of your Windows screen and a dock to the bottom: music, calendar, clipboard, search and system controls, one hover away." data-i18n-attr="content:meta.desc">
+<meta property="og:url" content="https://od-forge.github.io/od-notch-dock/">
+<meta property="og:image" content="https://od-forge.github.io/od-notch-dock/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OD Notch &amp; Dock: a glass notch and dock for Windows" data-i18n-attr="content:meta.title">
+<meta name="twitter:description" content="OD Notch &amp; Dock adds a glass notch to the top of your Windows screen and a dock to the bottom: music, calendar, clipboard, search and system controls, one hover away." data-i18n-attr="content:meta.desc">
+<meta name="twitter:image" content="https://od-forge.github.io/od-notch-dock/assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/dil-secici.css">
+<link rel="preload" as="image" href="assets/od-forge.webp">
+<link rel="stylesheet" href="assets/acilis.css">
+<link rel="stylesheet" href="assets/site.css">
+<script>window.OND_LANGS=[{"c":"tr","n":"Türkçe","e":"Turkish","t":"tr-TR","rtl":false},{"c":"en","n":"English","e":"English","t":"en-US","rtl":false},{"c":"zh","n":"中文","e":"Chinese","t":"zh-CN","rtl":false},{"c":"ja","n":"日本語","e":"Japanese","t":"ja-JP","rtl":false},{"c":"ko","n":"한국어","e":"Korean","t":"ko-KR","rtl":false},{"c":"ar","n":"العربية","e":"Arabic","t":"ar-SA","rtl":true},{"c":"th","n":"ไทย","e":"Thai","t":"th-TH","rtl":false},{"c":"hi","n":"हिन्दी","e":"Hindi","t":"hi-IN","rtl":false},{"c":"vi","n":"Tiếng Việt","e":"Vietnamese","t":"vi-VN","rtl":false},{"c":"id","n":"Bahasa Indonesia","e":"Indonesian","t":"id-ID","rtl":false},{"c":"ru","n":"Русский","e":"Russian","t":"ru-RU","rtl":false},{"c":"uk","n":"Українська","e":"Ukrainian","t":"uk-UA","rtl":false},{"c":"pl","n":"Polski","e":"Polish","t":"pl-PL","rtl":false},{"c":"cs","n":"Čeština","e":"Czech","t":"cs-CZ","rtl":false},{"c":"ro","n":"Română","e":"Romanian","t":"ro-RO","rtl":false},{"c":"de","n":"Deutsch","e":"German","t":"de-DE","rtl":false},{"c":"fr","n":"Français","e":"French","t":"fr-FR","rtl":false},{"c":"es","n":"Español","e":"Spanish","t":"es-ES","rtl":false},{"c":"it","n":"Italiano","e":"Italian","t":"it-IT","rtl":false},{"c":"pt","n":"Português","e":"Portuguese","t":"pt-PT","rtl":false},{"c":"nl","n":"Nederlands","e":"Dutch","t":"nl-NL","rtl":false},{"c":"sr","n":"Srpski","e":"Serbian","t":"sr-Latn-RS","rtl":false},{"c":"fa","n":"فارسی","e":"Persian","t":"fa-IR","rtl":true}];
+(function () {
+  var d = document.documentElement, page = d.getAttribute("data-page");
+  d.classList.remove("no-js"); d.classList.add("js");
+  var codes = window.OND_LANGS.map(function (l) { return l.c; });
+  function ok(c) { return c && codes.indexOf(c) >= 0; }
+  var q = new URLSearchParams(location.search), stored = null;
+  try { stored = localStorage.getItem("ond-lang"); } catch (e) {}
+  var lang = q.get("lang");
+  if (!ok(lang)) lang = stored;
+  if (!ok(lang)) {
+    lang = "en";
+    var nav = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < nav.length; i++) { var c = String(nav[i]).toLowerCase().split("-")[0]; if (ok(c)) { lang = c; break; } }
+  }
+  window.OND_LANG = lang;
+  if (lang !== "en") {
+    d.classList.add("pre-i18n");
+    var s = document.createElement("script"); s.src = "assets/i18n/" + lang + ".js"; s.async = false;
+    document.head.appendChild(s);
+    setTimeout(function () { d.classList.remove("pre-i18n"); }, 2500);
+  }
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var navType = "navigate";
+  try { var e = performance.getEntriesByType("navigation")[0]; if (e) navType = e.type; } catch (e2) {}
+  var internal = false;
+  try { internal = !!document.referrer && new URL(".", document.referrer).href === new URL(".", location.href).href; } catch (e3) {}
+  var arriving = false;
+  try { arriving = sessionStorage.getItem("ond-pt") === "1"; sessionStorage.removeItem("ond-pt"); } catch (e4) {}
+  var play = page === "index" ? navType === "reload" || (!internal && !arriving && navType !== "back_forward") : navType === "reload";
+  if (reduced) play = false;
+  if (q.get("splash") === "1") play = true;
+  if (!play) d.classList.add("nosplash");
+  if (arriving && !play) d.classList.add("pt-arrive");
+  window.OND_SPLASH = play;
+})();</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OD Notch & Dock",
+  "description": "OD Notch &amp; Dock adds a glass notch to the top of your Windows screen and a dock to the bottom: music, calendar, clipboard, search and system controls, one hover away.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "url": "https://od-forge.github.io/od-notch-dock/",
+  "image": "https://od-forge.github.io/od-notch-dock/assets/od-notch-dock-icon-512.webp",
+  "inLanguage": ["tr-TR", "en-US", "zh-CN", "ja-JP", "ko-KR", "ar-SA", "th-TH", "hi-IN", "vi-VN", "id-ID", "ru-RU", "uk-UA", "pl-PL", "cs-CZ", "ro-RO", "de-DE", "fr-FR", "es-ES", "it-IT", "pt-PT", "nl-NL", "sr-Latn-RS", "fa-IR"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script defer src="assets/i18n/en.js"></script>
+<script defer src="assets/dil-secici.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<div id="splash" lang="en" aria-hidden="true"></div>
+<script src="assets/acilis.js"></script>
+<script>Acilis.oynat({ oyna: window.OND_SPLASH, studyo: 'OD FORGE', studyoLogo: 'assets/od-forge.webp', urun: 'OD Notch & Dock', ikon: 'assets/od-notch-dock-icon-512.webp' });</script>
+
+<div class="pt" id="pt" aria-hidden="true"><div class="pt-in"><img src="assets/od-notch-dock-icon-256.webp" alt="" width="56" height="56"><span>OD Notch &amp; Dock</span></div></div>
+
+
+<div class="bg" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="grain"></div></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<div class="nav-wrap">
+  <nav class="nav glass" aria-label="OD Notch &amp; Dock">
+    <a class="brand" href="#top"><img src="assets/od-notch-dock-icon-256.webp" alt="" width="30" height="30">OD Notch &amp; Dock</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#pricing" data-i18n="nav.pricing">Free &amp; Pro</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <span class="nav-ind" id="navInd" aria-hidden="true"></span>
+    </div>
+    <a class="odf-l" href="https://od-forge.github.io/" target="_blank" rel="noopener" aria-label="OD Forge" title="OD Forge"><img src="assets/od-forge-mark.webp" alt="" width="36" height="21"><span>OD Forge</span></a>
+    <div class="ls"></div>
+    <a class="btn btn-primary btn-sm nav-cta" href="https://apps.microsoft.com/search/publisher?name=OD%20Forge" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="nav.download">Download</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="Open menu" data-i18n-attr="aria-label:nav.menu"><span></span><span></span></button>
+  </nav>
+</div>
+<div class="mmenu" id="mmenu">
+  <a href="#how" data-i18n="nav.how">How it works</a>
+  <a href="#features" data-i18n="nav.features">Features</a>
+  <a href="#themes" data-i18n="themes.eyebrow">Themes</a>
+  <a href="#pricing" data-i18n="nav.pricing">Free &amp; Pro</a>
+  <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+  <a href="#faq" data-i18n="nav.faq">FAQ</a>
+  <a class="odf-m" href="https://od-forge.github.io/" target="_blank" rel="noopener"><img src="assets/od-forge-mark.webp" alt="" width="56" height="32"><span>OD Forge</span></a>
+  <a class="btn btn-primary" href="https://apps.microsoft.com/search/publisher?name=OD%20Forge" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="hero.cta">Get it on Microsoft Store</span></a>
+</div>
+
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow rv" style="--d:0ms"><span data-i18n="hero.eyebrow">For Windows 10 &amp; 11</span></span>
+      <h1>
+        <span class="line-mask rl" style="--d:80ms"><span data-i18n="hero.line1">Your desktop,</span></span>
+        <span class="line-mask rl" style="--d:180ms"><span class="iris-text" data-i18n="hero.line2">one hover away.</span></span>
+      </h1>
+      <p class="lead rv" style="--d:300ms" data-i18n="hero.sub">OD Notch &amp; Dock puts a glass notch at the top of your screen and a dock at the bottom. Music, calendar, clipboard, search and system controls open the moment your pointer arrives, then get out of the way.</p>
+      <div class="hero-actions rv" style="--d:400ms">
+        <a class="btn btn-primary" href="https://apps.microsoft.com/search/publisher?name=OD%20Forge" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="hero.cta">Get it on Microsoft Store</span></a>
+        <a class="btn btn-ghost" href="#how"><span data-i18n="hero.cta2">See how it works</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+      <p class="trust rv" style="--d:480ms" data-i18n="hero.trust">Free to start · No account · Windows 10 &amp; 11</p>
+    </div>
+
+    <div class="hshot" id="hshot">
+      <div class="hs-frame">
+        <img class="on" src="assets/ekran-muzik.webp" width="1600" height="900" alt="Your music with cover art and controls, one hover away" data-i18n-attr="alt:ss.muzik">
+        <img src="assets/ekran-takvim.webp" width="1600" height="900" alt="Events, alarms and timers in one calendar" data-i18n-attr="alt:ss.takvim">
+        <img src="assets/ekran-belge.webp" width="1600" height="900" alt="Convert documents in a few clicks" data-i18n-attr="alt:ss.belge">
+        <img src="assets/ekran-dock.webp" width="1600" height="900" alt="A glass dock with live window previews" data-i18n-attr="alt:ss.dock">
+        <img src="assets/ekran-temalar.webp" width="1600" height="900" alt="Pick a ready-made theme or build your own" data-i18n-attr="alt:ss.temalar">
+      </div>
+      <div class="hs-dots" id="hsDots" aria-hidden="true"><button type="button" tabindex="-1" class="on"></button><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="OD Notch &amp; Dock">
+  <div class="wrap">
+    <div class="stats-row rv">
+      <div class="stat"><b data-count="23">23</b><span data-i18n="stats.languages">interface languages</span></div>
+      <div class="stat"><b data-count="13">13</b><span data-i18n="stats.tabs">tabs in the notch</span></div>
+      <div class="stat"><b data-count="0">0</b><span data-i18n="stats.account">accounts needed</span></div>
+      <div class="stat"><b data-count="2">2</b><span data-i18n="stats.styles">dock styles</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATEMENT ============ -->
+<section class="section statement">
+  <div class="wrap"><p id="statement" data-i18n="statement">Everything you reach for all day lives one hover from where your pointer already is, and disappears when you are done.</p></div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how" id="how">
+  <div class="how-sticky">
+    <div class="wrap how-grid">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
+          <h2 data-i18n="how.title">Three steps, then it stays out of your way</h2>
+        </div>
+        <div class="steps" id="steps">
+          <button class="step on" type="button" data-step="0"><span class="step-num">01</span><h3 data-i18n="how.s1.t">Install</h3><p data-i18n="how.s1.d">Get OD Notch &amp; Dock from Microsoft Store. A short setup asks three questions and you are ready.</p><span class="bar"></span></button>
+          <button class="step" type="button" data-step="1"><span class="step-num">02</span><h3 data-i18n="how.s2.t">Hover the notch</h3><p data-i18n="how.s2.d">Rest your pointer on the pill at the top. It springs open into a panel with your tabs, and closes when you move away.</p><span class="bar"></span></button>
+          <button class="step" type="button" data-step="2"><span class="step-num">03</span><h3 data-i18n="how.s3.t">Make it yours</h3><p data-i18n="how.s3.d">Pin any app, folder, site or command to the notch and the dock, reorder tabs, move the notch and pick Dock or Bar style.</p><span class="bar"></span></button>
+        </div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="scene on"><img src="assets/ekran-dock.webp" width="1600" height="900" alt="" loading="lazy"></div>
+        <div class="scene"><img src="assets/ekran-muzik.webp" width="1600" height="900" alt="" loading="lazy"></div>
+        <div class="scene"><img src="assets/ekran-temalar.webp" width="1600" height="900" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow rv" data-i18n="feat.eyebrow">Features</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="feat.title">A small hub that does a lot</h2>
+      <p class="lead rv" style="--d:160ms" data-i18n="feat.sub">Thirteen tabs in the notch, a glass dock below, and small tools for your whole day.</p>
+    </div>
+    <div class="bento">
+      <article class="card glass c-6 card-big rv">
+        <div>
+          <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 16h10"/></svg></span>
+          <h3 data-i18n="feat.dock.t">A dock that can replace the taskbar</h3>
+          <p data-i18n="feat.dock.d">Pinned and running apps, Start button, clock and status icons. Turn the Windows taskbar off only if you want to: it comes back automatically if OD Notch &amp; Dock closes or crashes. Drag a file onto an app in the dock and it opens right there. Folders keep several files under one icon.</p>
+        </div>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-dock.webp" width="663" height="297" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-3 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>
+        <h3 data-i18n="feat.music.t">Music, wherever it plays</h3>
+        <p data-i18n="feat.music.d">Cover art, play/pause and skip for Spotify, browsers and any app that talks to Windows media controls. The pill shows a live equalizer.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-muzik.webp" width="750" height="278" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-3 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h11M4 11h8M4 16h6"/><path d="M16.5 17V9.5l3.5-1"/><circle cx="14.7" cy="17.2" r="1.9"/></svg></span>
+        <h3 class="h-pro"><span data-i18n="feat.lyrics.t">Synced lyrics</span><span class="badge">Pro</span></h3>
+        <p data-i18n="feat.lyrics.d">Lyrics that follow the song line by line. Lyrics may be missing for some songs. You can then search the web.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-sozler.webp" width="560" height="208" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-3 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+        <h3 data-i18n="feat.cal.t">Calendar, alarms, timers</h3>
+        <p data-i18n="feat.cal.d">Your Windows and Outlook events, plus alarms and countdowns that ring as real Windows notifications, even when OD Notch &amp; Dock is closed. Add events of your own and focus with the Pomodoro timer.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-takvim.webp" width="870" height="322" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-3 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 16v-4M12 16V6M17 16V9"/></svg></span>
+        <h3 data-i18n="feat.screen.t">Screen time</h3>
+        <p data-i18n="feat.screen.d">See how long you used each app today and over the last 7 days. The times stay on your PC, and you can turn counting off.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-sure.webp" width="978" height="362" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4.5h6V3H9zM9 11h6M9 15h4"/></svg></span>
+        <h3 data-i18n="feat.clip.t">Clipboard &amp; file shelf</h3>
+        <p data-i18n="feat.clip.d">Recent copies one click away, and a shelf to park files while you move between folders. Pro also keeps pictures and files.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-raf.webp" width="670" height="306" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H7a2 2 0 0 0-2 2v6M13 3v5h5M13 3l5 5v4"/><path d="M4 17h12M13 14l3 3-3 3"/></svg></span>
+        <h3 class="h-pro"><span data-i18n="feat.docs.t">Convert documents</span><span class="badge">Pro</span></h3>
+        <p data-i18n="feat.docs.d">Turn Word, Excel, PowerPoint, text and images into PDF, or a PDF into Word, text or images. Merge several files into one PDF.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-belge.webp" width="680" height="310" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:160ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+        <h3 data-i18n="feat.shots.t">Screenshots</h3>
+        <p data-i18n="feat.shots.d">Capture a region or the whole screen. The picture is saved, copied and added to the file shelf.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-goruntu.webp" width="392" height="180" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5.5 13.5H12L11 21l7.5-10.5H12z"/></svg></span>
+        <h3 data-i18n="feat.live.t">Live notices</h3>
+        <p data-i18n="feat.live.d">Charger plugged in, headphones connected, a new message: the notch opens for a moment and tells you.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-bildirim.webp" width="500" height="227" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h9M18 6h1M5 12h3M12 12h7M5 18h11M20 18h-1"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
+        <h3 data-i18n="feat.control.t">Control center</h3>
+        <p data-i18n="feat.control.d">Volume, brightness, Wi-Fi, Bluetooth and the battery of your headphones, mouse and keyboard.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-kontrol.webp" width="544" height="250" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:160ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><path d="M13.5 16.5h6M16.5 13.5v6"/></svg></span>
+        <h3 data-i18n="feat.quick.t">Quick settings</h3>
+        <p data-i18n="feat.quick.d">Wi-Fi, night light, live captions, casting, sound output and a volume mixer, right from the dock.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-hizli.webp" width="544" height="248" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-8 5.5 5.5 0 0 0-10.6 1.4A3.3 3.3 0 0 0 7 18Z"/></svg></span>
+        <h3 data-i18n="feat.weather.t">Weather</h3>
+        <p data-i18n="feat.weather.d">A tab of its own: use your location or pick a city. Hourly and 7-day forecasts with Pro.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-hava.webp" width="443" height="202" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-.9.7-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span>
+        <h3 data-i18n="feat.wall.t">Glass that follows your wallpaper</h3>
+        <p data-i18n="feat.wall.d">Accent colours are picked from your desktop background, with a lighter glass mode on battery.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-duvar.webp" width="484" height="220" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv" style="--d:160ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M9 5.5h6v1.5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"/></svg></span>
+        <h3 data-i18n="feat.fit.t">Fits your screen</h3>
+        <p data-i18n="feat.fit.d">Move the notch along the top, change its size, hide it in full-screen games and videos. With Pro, the notch and the dock can sit anywhere on the screen.</p>
+        <div class="shot" aria-hidden="true"><img src="assets/kesit-sigar.webp" width="642" height="292" alt="" loading="lazy"></div>
+      </article>
+      <article class="card glass c-2 rv">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span>
+        <h3 data-i18n="feat.search.t">Search</h3>
+        <p data-i18n="feat.search.d">Apps, Windows settings and your indexed files. Press Enter to open the top result.</p>
+      </article>
+      <article class="card glass c-2 rv" style="--d:80ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>
+        <h3 data-i18n="feat.notif.t">Notifications</h3>
+        <p data-i18n="feat.notif.d">See what other apps sent, open the app with a click, dismiss with a swipe.</p>
+      </article>
+      <article class="card glass c-2 rv" style="--d:160ms">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="11" rx="2.5"/><path d="m16 11 5-3v9l-5-3"/></svg></span>
+        <h3 data-i18n="feat.privacy.t">Camera &amp; mic indicator</h3>
+        <p data-i18n="feat.privacy.d">A green or orange dot on the notch while any app uses your camera or microphone.</p>
+        <div class="chips" aria-hidden="true"><span class="chip"><span class="dot" style="background:var(--success)"></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="11" rx="2.5"/><path d="m16 11 5-3v9l-5-3"/></svg></span><span class="chip"><span class="dot" style="background:var(--warning)"></span>🎙️</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section class="section" id="screens">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow rv" data-i18n="ss.eyebrow">Screenshots</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="ss.title">The app as it looks on your desktop</h2>
+    </div>
+    <div class="gal rv" id="gal">
+      <div class="gal-main">
+        <figure class="on"><img src="assets/ekran-muzik.webp" width="1600" height="900" alt="Your music with cover art and controls, one hover away" data-i18n-attr="alt:ss.muzik" loading="lazy"><figcaption><span data-i18n="ss.muzik">Your music with cover art and controls, one hover away</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-dock.webp" width="1600" height="900" alt="A glass dock with live window previews" data-i18n-attr="alt:ss.dock" loading="lazy"><figcaption><span data-i18n="ss.dock">A glass dock with live window previews</span><span class="badge">Pro</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-takvim.webp" width="1600" height="900" alt="Events, alarms and timers in one calendar" data-i18n-attr="alt:ss.takvim" loading="lazy"><figcaption><span data-i18n="ss.takvim">Events, alarms and timers in one calendar</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-raf.webp" width="1600" height="900" alt="Keep files on the shelf and drag them out later" data-i18n-attr="alt:ss.raf" loading="lazy"><figcaption><span data-i18n="ss.raf">Keep files on the shelf and drag them out later</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-belge.webp" width="1600" height="900" alt="Convert documents in a few clicks" data-i18n-attr="alt:ss.belge" loading="lazy"><figcaption><span data-i18n="ss.belge">Convert documents in a few clicks</span><span class="badge">Pro</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-hizli.webp" width="1600" height="900" alt="Sound, Wi-Fi, Bluetooth and more in quick settings" data-i18n-attr="alt:ss.hizli" loading="lazy"><figcaption><span data-i18n="ss.hizli">Sound, Wi-Fi, Bluetooth and more in quick settings</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-hava.webp" width="1600" height="900" alt="Hourly and 7-day weather" data-i18n-attr="alt:ss.hava" loading="lazy"><figcaption><span data-i18n="ss.hava">Hourly and 7-day weather</span><span class="badge">Pro</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-sure.webp" width="1600" height="900" alt="See where your screen time goes, kept only on your PC" data-i18n-attr="alt:ss.sure" loading="lazy"><figcaption><span data-i18n="ss.sure">See where your screen time goes, kept only on your PC</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-sistem.webp" width="1600" height="900" alt="Live graphs of your PC&#x27;s performance" data-i18n-attr="alt:ss.sistem" loading="lazy"><figcaption><span data-i18n="ss.sistem">Live graphs of your PC&#x27;s performance</span><span class="badge">Pro</span></figcaption></figure>
+        <figure class=""><img src="assets/ekran-temalar.webp" width="1600" height="900" alt="Pick a ready-made theme or build your own" data-i18n-attr="alt:ss.temalar" loading="lazy"><figcaption><span data-i18n="ss.temalar">Pick a ready-made theme or build your own</span><span class="badge">Pro</span></figcaption></figure>
+        <button type="button" class="gal-nav prev" aria-label="Previous" data-i18n-attr="aria-label:pp.prev"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button type="button" class="gal-nav next" aria-label="Next" data-i18n-attr="aria-label:pp.next"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+      <div class="gal-th" id="galTh">
+        <button type="button" class="on" aria-pressed="true" aria-label="Your music with cover art and controls, one hover away" data-i18n-attr="aria-label:ss.muzik"><img src="assets/kucuk-muzik.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="A glass dock with live window previews" data-i18n-attr="aria-label:ss.dock"><img src="assets/kucuk-dock.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Events, alarms and timers in one calendar" data-i18n-attr="aria-label:ss.takvim"><img src="assets/kucuk-takvim.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Keep files on the shelf and drag them out later" data-i18n-attr="aria-label:ss.raf"><img src="assets/kucuk-raf.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Convert documents in a few clicks" data-i18n-attr="aria-label:ss.belge"><img src="assets/kucuk-belge.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Sound, Wi-Fi, Bluetooth and more in quick settings" data-i18n-attr="aria-label:ss.hizli"><img src="assets/kucuk-hizli.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Hourly and 7-day weather" data-i18n-attr="aria-label:ss.hava"><img src="assets/kucuk-hava.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="See where your screen time goes, kept only on your PC" data-i18n-attr="aria-label:ss.sure"><img src="assets/kucuk-sure.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Live graphs of your PC&#x27;s performance" data-i18n-attr="aria-label:ss.sistem"><img src="assets/kucuk-sistem.webp" width="320" height="180" alt="" loading="lazy"></button>
+        <button type="button" class="" aria-pressed="false" aria-label="Pick a ready-made theme or build your own" data-i18n-attr="aria-label:ss.temalar"><img src="assets/kucuk-temalar.webp" width="320" height="180" alt="" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THEMES ============ -->
+<section class="section" id="themes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow rv" data-i18n="themes.eyebrow">Themes</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="themes.title">Dress it to match your style</h2>
+      <p class="lead rv" style="--d:160ms" data-i18n="themes.sub">The Dark glass theme is free. Pro adds 21 more, from plain glass to neon. Tap one to try it here.</p>
+    </div>
+    <div class="th-grid" id="thGrid">
+      <div class="th-stage rv" id="thStage" data-wall="0">
+        <span class="th-wall w0"></span><span class="th-wall w1"></span><span class="th-wall w2"></span>
+        <div class="th-surf th-notch" aria-hidden="true">
+          <img class="th-art" src="assets/kapak.webp" width="36" height="36" alt=""><strong>Paper Lanterns</strong><span class="th-eq"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <div class="th-surf th-dock" aria-hidden="true">
+          <span class="ac"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg></span><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span><i class="ap a0"></i><i class="ap a1"></i><i class="ap a2"></i><i class="ap a3"></i><i class="ap a4"></i><i class="ap a5"></i><b>10:24 AM</b>
+        </div>
+        <div class="th-walls" role="group" aria-label="Change the wallpaper" data-i18n-attr="aria-label:themes.wall">
+          <button type="button" class="on" aria-pressed="true" aria-label="1"><i></i></button><button type="button" aria-pressed="false" aria-label="2"><i></i></button><button type="button" aria-pressed="false" aria-label="3"><i></i></button>
+        </div>
+      </div>
+      <div class="th-list rv" id="thList" role="group" aria-label="Themes" data-i18n-attr="aria-label:themes.eyebrow" style="--d:100ms">
+        <button type="button" class="th-b on" aria-pressed="true" data-t="glass" data-light="0" data-tex="" style="--ta:#06060cc7;--tb:#06060cc7;--tc:#8fa8ff;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.glass">Dark glass</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="adaptive" data-light="0" data-tex="" style="--ta:#0b1020d1;--tb:#140f28d1;--tc:#8fa8ff;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.adaptive">Adaptive</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="light" data-light="1" data-tex="" style="--ta:#f4f6fbdb;--tb:#f4f6fbdb;--tc:#2f49b8;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.light">Light glass</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="crystal" data-light="0" data-tex="crystal" style="--ta:#0b1020b8;--tb:#0b1020b8;--tc:#d6e0ff;--tr:36px"><i class="th-sw"></i><span data-i18n="theme.crystal">Crystal</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="midnight" data-light="0" data-tex="" style="--ta:#000000ff;--tb:#000000ff;--tc:#8fa8ff;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.midnight">Midnight black</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="graphite" data-light="0" data-tex="" style="--ta:#1c1e24f0;--tb:#1c1e24f0;--tc:#c9ced8;--tr:17px"><i class="th-sw"></i><span data-i18n="theme.graphite">Graphite</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="aurora" data-light="0" data-tex="aurora" style="--ta:#06141ccc;--tb:#1a1036cc;--tc:#5cf2c0;--tr:31px"><i class="th-sw"></i><span data-i18n="theme.aurora">Aurora</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="sunset" data-light="0" data-tex="" style="--ta:#2a0f1ed6;--tb:#301607d6;--tc:#ff9a5c;--tr:31px"><i class="th-sw"></i><span data-i18n="theme.sunset">Sunset</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="ocean" data-light="0" data-tex="" style="--ta:#04182bd9;--tb:#062a33d9;--tc:#4fc8ff;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.ocean">Ocean</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="ember" data-light="0" data-tex="" style="--ta:#1a0503e0;--tb:#3a0a04e0;--tc:#ff7a45;--tr:25px"><i class="th-sw"></i><span data-i18n="theme.ember">Ember</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="forest" data-light="0" data-tex="" style="--ta:#07170ddb;--tb:#14260fdb;--tc:#9be15d;--tr:28px"><i class="th-sw"></i><span data-i18n="theme.forest">Forest</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="sakura" data-light="1" data-tex="" style="--ta:#fbe9f0e0;--tb:#f6eefbe0;--tc:#a12a60;--tr:36px"><i class="th-sw"></i><span data-i18n="theme.sakura">Sakura</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="lavender" data-light="1" data-tex="" style="--ta:#efebfce0;--tb:#e6e9fde0;--tc:#5b3fb5;--tr:36px"><i class="th-sw"></i><span data-i18n="theme.lavender">Lavender</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="peach" data-light="1" data-tex="" style="--ta:#fdeee4e0;--tb:#fce6e1e0;--tc:#963610;--tr:36px"><i class="th-sw"></i><span data-i18n="theme.peach">Peach</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="mint" data-light="1" data-tex="" style="--ta:#e8f8f1e0;--tb:#e3f4f8e0;--tc:#0a654d;--tr:36px"><i class="th-sw"></i><span data-i18n="theme.mint">Mint</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="neon" data-light="0" data-tex="line" style="--ta:#0a0614e0;--tb:#0a0614e0;--tc:#ff5cf4;--tr:20px"><i class="th-sw"></i><span data-i18n="theme.neon">Neon</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="cyber" data-light="0" data-tex="line" style="--ta:#0b0c10eb;--tb:#14140aeb;--tc:#ffe600;--tr:6px"><i class="th-sw"></i><span data-i18n="theme.cyber">Cyber</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="retro" data-light="0" data-tex="under" style="--ta:#1b0b3ae0;--tb:#3b0a45e0;--tc:#ff6ec7;--tr:22px"><i class="th-sw"></i><span data-i18n="theme.retro">Retro wave</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="terminal" data-light="0" data-tex="terminal" style="--ta:#020a04f2;--tb:#020a04f2;--tc:#3dff7a;--tr:8px"><i class="th-sw"></i><span data-i18n="theme.terminal">Terminal</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="galaxy" data-light="0" data-tex="galaxy" style="--ta:#080714f0;--tb:#22123ff0;--tc:#b79bff;--tr:31px"><i class="th-sw"></i><span data-i18n="theme.galaxy">Galaxy</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="carbon" data-light="0" data-tex="carbon" style="--ta:#121317f7;--tb:#22242af7;--tc:#ff5a5f;--tr:14px"><i class="th-sw"></i><span data-i18n="theme.carbon">Carbon</span></button>
+        <button type="button" class="th-b" aria-pressed="false" data-t="marble" data-light="1" data-tex="marble" style="--ta:#f3f2eff5;--tb:#e4e2ddf5;--tc:#7a5312;--tr:22px"><i class="th-sw"></i><span data-i18n="theme.marble">Marble</span></button>
+      </div>
+    </div>
+    <ul class="ticks th-ticks">
+      <li class="rv"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="themes.1">The Adaptive theme takes its colours from your wallpaper and turns light or dark along with it.</span><span class="badge">Pro</span></li>
+      <li class="rv" style="--d:80ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="themes.2">Make your own theme: pick the colours, the corners and a background image, then share it with a short code.</span><span class="badge">Pro</span></li>
+      <li class="rv" style="--d:160ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="themes.3">One theme for day, another for night: it switches by the clock or with Windows light and dark mode.</span><span class="badge">Pro</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow rv" data-i18n="price.eyebrow">Free &amp; Pro</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="price.title">Free for good. Pro when you want more.</h2>
+      <p class="lead rv" style="--d:160ms" data-i18n="price.sub">No trial clock and no subscription. Pro is a single purchase in Microsoft Store.</p>
+    </div>
+    <div class="prices">
+      <article class="price glass rv">
+        <h3 data-i18n="price.free.name">Free</h3>
+        <div class="amount" data-i18n="price.free.price">0</div>
+        <p class="note" data-i18n="price.free.note">Forever, not a trial</p>
+        <ul>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.1">Twelve tabs in the notch</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.2">Glass dock, optionally in place of the taskbar</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.3">Music, calendar, alarms and search</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.4">Clipboard history (20 items) and file shelf (5 files)</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.5">4 shortcuts in the notch, 1 timer</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.6">Current weather, notifications, control center</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.7">All 23 interface languages</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.free.8">Screen time, Pomodoro and screenshots</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://apps.microsoft.com/search/publisher?name=OD%20Forge" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="price.free.cta">Get OD Notch &amp; Dock</span></a>
+      </article>
+      <article class="price pro glass rv" style="--d:120ms">
+        <h3><span data-i18n="price.pro.name">Pro</span><span class="badge" data-i18n="price.pro.badge">Recommended</span></h3>
+        <div class="amount" data-i18n="price.pro.price">One-time</div>
+        <p class="note" data-i18n="price.pro.note">Price announced at launch · no subscription</p>
+        <ul>
+          <li class="lead-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.0">Everything in Free, plus:</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.1">Unlimited clipboard, shelf, shortcuts and timers</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.2">Website and command shortcuts</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.3">Bar style and a dock on every monitor</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.4">Live window previews and app groups</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.5">21 more themes, including one that takes its colours from your wallpaper</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.6">Repeating alarms, hourly and 7-day weather</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.7">System stats panel and image conversion</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.8">Document converter (PDF, Word…)</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.9">Synced lyrics</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.10">Images and files in the clipboard</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.11">Notch and dock anywhere on the screen</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.12">Make your own theme too, and let day and night themes switch by themselves</span></li>
+          <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="price.pro.13">Your own alarm sound (mp3, mp4…)</span></li>
+        </ul>
+        <span class="btn btn-ghost" aria-disabled="true"><span data-i18n="price.pro.cta">Upgrade inside the app</span></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY ============ -->
+<section class="section" id="privacy">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rv" data-i18n="privacy.eyebrow">Privacy</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="privacy.title">Your desktop stays yours</h2>
+      <p class="lead rv" style="--d:160ms;margin-top:18px" data-i18n="privacy.sub">OD Notch &amp; Dock works on your PC. There is no account to create and nothing to sign in to.</p>
+      <ul class="ticks">
+        <li class="rv"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="privacy.1">Settings, notes, alarms and shortcuts are stored in a folder on your computer. Your own events and screen time stay there too.</span></li>
+        <li class="rv" style="--d:80ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="privacy.2">Clipboard history lives in memory only and is never written to disk.</span></li>
+        <li class="rv" style="--d:160ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="privacy.3">No ads, no tracking, no analytics. Only the weather, the Store purchase check and, if you turn them on, song lyrics go online.</span></li>
+      </ul>
+      <a class="link rv" href="privacy.html" data-pt data-i18n="privacy.link">Read the privacy policy</a>
+    </div>
+    <div class="shield" id="shield" aria-hidden="true">
+  <svg viewBox="0 0 400 400">
+    <defs>
+      <linearGradient id="shFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa8ff" stop-opacity=".22"/><stop offset="1" stop-color="#b48cff" stop-opacity=".06"/></linearGradient>
+      <linearGradient id="shStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ce3d4"/><stop offset=".5" stop-color="#8fa8ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient>
+      <linearGradient id="shScan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bccaff" stop-opacity="0"/><stop offset=".5" stop-color="#bccaff" stop-opacity=".45"/><stop offset="1" stop-color="#bccaff" stop-opacity="0"/></linearGradient>
+      <clipPath id="shClip"><path d="M200 70 L300 108 V200 C300 262 258 306 200 330 C142 306 100 262 100 200 V108 Z"/></clipPath>
+    </defs>
+    <circle class="sh-ring" cx="200" cy="200" r="188"/>
+    <circle class="sh-ring dash" cx="200" cy="200" r="168"/>
+    <circle class="sh-ring dots" cx="200" cy="200" r="148"/>
+    <g class="sh-orbit"><circle cx="200" cy="12" r="4" fill="#7ce3d4"/></g>
+    <g class="sh-orbit b"><circle cx="200" cy="52" r="3" fill="#b48cff"/></g>
+    <ellipse class="sh-glow" cx="200" cy="210" rx="90" ry="100" fill="#8fa8ff"/>
+    <path d="M200 70 L300 108 V200 C300 262 258 306 200 330 C142 306 100 262 100 200 V108 Z" fill="url(#shFill)"/>
+    <g clip-path="url(#shClip)"><rect class="sh-scan" x="90" y="180" width="220" height="40" fill="url(#shScan)"/></g>
+    <path class="sh-draw" style="--l:100" pathLength="100" d="M200 70 L300 108 V200 C300 262 258 306 200 330 C142 306 100 262 100 200 V108 Z" fill="none" stroke="url(#shStroke)" stroke-width="2.5" stroke-linejoin="round"/>
+    <g class="sh-lock">
+      <path class="sh-draw" style="--l:100" pathLength="100" d="M178 200 V184 a22 22 0 0 1 44 0 V200" fill="none" stroke="#bccaff" stroke-width="7" stroke-linecap="round"/>
+      <rect x="166" y="198" width="68" height="54" rx="12" fill="#17181e" stroke="url(#shStroke)" stroke-width="2.5"/>
+      <circle cx="200" cy="220" r="6" fill="#bccaff"/><rect x="197.5" y="222" width="5" height="14" rx="2.5" fill="#bccaff"/>
+    </g>
+  </svg>
+  <span class="tag t1" data-i18n="shield.1">No account needed</span>
+  <span class="tag t2" data-i18n="shield.2">No ads or tracking</span>
+  <span class="tag t3" data-i18n="shield.3">Data stays on your PC</span>
+  <span class="tag t4" data-i18n="shield.4">Clipboard never saved</span>
+</div>
+
+  </div>
+</section>
+
+<!-- ============ OFFLINE + REQUIREMENTS ============ -->
+<section class="section" id="offline">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rv" data-i18n="offline.eyebrow">Works offline</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="offline.title">No internet? Almost everything still works.</h2>
+      <p class="lead rv" style="--d:160ms;margin-top:18px" data-i18n="offline.sub">Only three things need a connection: the weather, song lyrics, and checking your Pro purchase with Microsoft Store (the last answer is remembered for offline use).</p>
+      <ul class="ticks">
+        <li class="rv"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="offline.1">Notch, dock, music, calendar and alarms work offline</span></li>
+        <li class="rv" style="--d:80ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="offline.2">Alarms ring even when OD Notch &amp; Dock is closed</span></li>
+        <li class="rv" style="--d:160ms"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span data-i18n="offline.3">If OD Notch &amp; Dock stops, the Windows taskbar comes back on its own</span></li>
+      </ul>
+    </div>
+    <div class="req glass rv">
+      <h3 data-i18n="req.title">System requirements</h3>
+      <dl>
+        <div><dt data-i18n="req.os">Windows</dt><dd data-i18n="req.os.v">10 (version 2004) or 11</dd></div>
+        <div><dt data-i18n="req.cpu">Processor</dt><dd data-i18n="req.cpu.v">x64 or ARM64</dd></div>
+        <div><dt data-i18n="req.store">Install</dt><dd data-i18n="req.store.v">Microsoft Store</dd></div>
+        <div><dt data-i18n="req.lang">Languages</dt><dd data-i18n="req.lang.v">23</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow rv" data-i18n="road.eyebrow">Roadmap</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="road.title">Where OD Notch &amp; Dock is going</h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <span class="tl-fill" id="tlFill"></span>
+      <div class="tl-item rv"><span class="badge" data-i18n="road.1.tag">Ready</span><h3 data-i18n="road.1.t">Launch features</h3><p data-i18n="road.1.d">Thirteen tabs, synced lyrics, screen time, document converter, screenshots, 22 themes, and a notch and dock you can place anywhere.</p></div>
+      <div class="tl-item rv"><span class="badge" data-i18n="road.2.tag">Next</span><h3 data-i18n="road.2.t">More for Pro</h3><p data-i18n="road.2.d">A game overlay and a market tracker.</p></div>
+      <div class="tl-item rv"><span class="badge" data-i18n="road.3.tag">Then</span><h3 data-i18n="road.3.t">Closed beta and launch</h3><p data-i18n="road.3.d">Testing with the most popular apps, performance tuning, then Microsoft Store.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow rv" data-i18n="faq.eyebrow">FAQ</span>
+      <h2 class="rv" style="--d:80ms" data-i18n="faq.title">Questions, answered</h2>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary><span data-i18n="faq.1.q">Do I have to give up the Windows taskbar?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.1.a">No. The dock starts above the taskbar. Hiding the taskbar is a switch in settings, and a small watchdog brings the taskbar back automatically if OD Notch &amp; Dock is closed or crashes.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.2.q">Is Free a trial?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.2.a">No. Free has no time limit. Pro is an optional one-time purchase that unlocks extra features; there is no subscription.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.3.q">Does it get in the way of games and videos?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.3.a">The notch hides itself when a game or video goes full screen, and comes back when you leave.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.4.q">Do I need an account?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.4.a">No. There is nothing to sign up for. Pro is tied to your Microsoft Store account, like any Store purchase.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.5.q">Why does the notifications tab ask for permission?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.5.a">Windows only lets an app read other apps&#x27; notifications after you allow it. OD Notch &amp; Dock reads them on your PC and does not send them anywhere.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.6.q">Can I put my own apps and sites in it?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.6.a">Yes. Add any app, folder, file or site to the notch and the dock. Website and command shortcuts are part of Pro.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.7.q">Which languages are supported?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.7.a">23: English, Turkish, German, French, Spanish, Italian, Portuguese, Russian, Ukrainian, Polish, Dutch, Czech, Romanian, Serbian, Arabic, Persian, Hindi, Thai, Vietnamese, Indonesian, Japanese, Korean and Chinese.</p></div></div></details>
+      <details class="rv"><summary><span data-i18n="faq.8.q">Which documents can I convert?</span><span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p data-i18n="faq.8.a">Word, Excel, PowerPoint, text, CSV, HTML and images to PDF, and PDF to Word, text or images. The work happens on your PC. With Microsoft Office or LibreOffice installed the full layout is kept; without them it is simplified, and some file types need one of the two. The converter is part of Pro.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section" id="download">
+  <div class="wrap">
+    <div class="cta-box glass rv">
+      <div>
+        <h2 data-i18n="cta.title">Give your desktop a notch.</h2>
+        <p class="lead" data-i18n="cta.sub">Install it, hover the top of your screen, and see what you have been missing.</p>
+        <a class="btn btn-primary" href="https://apps.microsoft.com/search/publisher?name=OD%20Forge" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span data-i18n="hero.cta">Get it on Microsoft Store</span></a>
+      </div>
+      <dl class="facts">
+        <div><dt data-i18n="cta.platform">Platform</dt><dd data-i18n="cta.platform.v">Windows 10 &amp; 11</dd></div>
+        <div><dt data-i18n="cta.price">Price</dt><dd data-i18n="cta.price.v">Free · Pro one-time</dd></div>
+        <div><dt data-i18n="cta.langs">Languages</dt><dd data-i18n="cta.langs.v">23</dd></div>
+        <div><dt data-i18n="cta.account">Account</dt><dd data-i18n="cta.account.v">Not needed</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top"><img src="assets/od-notch-dock-icon-256.webp" alt="" width="30" height="30" loading="lazy">OD Notch &amp; Dock</a>
+        <p data-i18n="foot.desc">A glass notch and dock for Windows.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.product">Product</h4>
+        <ul>
+          <li><a href="#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="#themes" data-i18n="themes.eyebrow">Themes</a></li>
+          <li><a href="#pricing" data-i18n="nav.pricing">Free &amp; Pro</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#download" data-i18n="nav.download">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.support">Support</h4>
+        <ul>
+          <li><a href="privacy.html" data-pt data-i18n="foot.privacy">Privacy policy</a></li>
+          <li><a href="mailto:odforge@hotmail.com">odforge@hotmail.com</a></li>
+          <li><a href="https://youtube.com/@od-forge?si=n7IINWZR8HEJ6h1n" target="_blank" rel="noopener">YouTube</a></li>
+          <li class="soon">Instagram <span data-i18n="foot.soon">Coming soon</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 OD Notch &amp; Dock. <span data-i18n="foot.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script>
+/* top bar: when the row gets tight, the OD Forge link keeps only its logo */
+(function(){
+  var html=document.documentElement,link=document.querySelector('.odf-l');if(!link)return;var row=link.parentElement;
+  function over(){var c=getComputedStyle(row),need=parseFloat(c.paddingLeft)+parseFloat(c.paddingRight)+4,n=0;
+    [].forEach.call(row.children,function(k){var s=getComputedStyle(k);if(s.display==='none'||s.position==='absolute'||s.position==='fixed')return;need+=k.classList.contains('brand')?Math.max(k.scrollWidth,k.offsetWidth):k.offsetWidth;n++});
+    return need+(parseFloat(c.columnGap)||0)*(n-1)+14>row.clientWidth}
+  function fit(){html.classList.remove('odf-mini','odf-burger');if(over()){html.classList.add('odf-mini');if(innerWidth>1240&&over()){html.classList.add('odf-burger');html.classList.remove('odf-mini');if(over())html.classList.add('odf-mini')}}}
+  addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  new MutationObserver(function(){fit();setTimeout(fit,60);setTimeout(fit,700)}).observe(html,{attributes:true,attributeFilter:['lang']});fit();
+})();
+</script>
+</body>
+</html>

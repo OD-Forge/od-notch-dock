@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://od-forge.github.io/od-notch-dock/sitemap.xml
